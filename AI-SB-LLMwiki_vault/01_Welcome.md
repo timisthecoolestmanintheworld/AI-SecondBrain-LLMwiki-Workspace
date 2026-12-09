@@ -16,3 +16,5 @@ In September, Meta Superintelligence followed with a white paper on how to build
 MindStudio summary of LLM Wiki and how to implement - well written, consider them for future content gathering [[What Is Andrej Karpathy's LLM Wiki How to Build a Personal Knowledge Base With Claude Code]]
 
 More from Mind Studio, this on taking PKM to Semantic Memory - interesting all local layout, need to compare & Contrast to NateBJone's Open Brain which looked to use a cloud vector database by design [[How to Build a Semantic Memory System for AI Agents Without Hermes Agent]]
+
+here's an edit performed on my Pfizer computer.
