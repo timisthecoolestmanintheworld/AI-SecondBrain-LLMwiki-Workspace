@@ -12,14 +12,14 @@ tags:
 - This is not a typical domain-specific agent. Its novelty comes from integrating two layers:
 	- A structured, auditable **knowledge architecture** separates what the agent knows from how it reasons.
 		- A **self-improvement loop** then compiles expert feedback into verified, regression-tested updates **without model retraining**.
-- Together, these two layers turn one-off expert corrections into permanent, compounding institutional memory, and the pattern is designed to generalize to other domains governed by retrievable text rather than model weights.
-- This system is saving domain subject matter experts (SME)s at Meta substantial time, allowing them to focus more on the work where their knowledge matters most.
+- Together, these two layers turn one-off expert corrections into permanent, ==compounding institutional memory,== and the pattern is designed to generalize to other domains governed by retrievable text rather than model weights.
+- This system is saving domain subject matters experts (SME)s at Meta substantial time, allowing them to focus more on the work where their knowledge matters most.
 
-Many large organizations have the same problem when it comes to specialist knowledge. While some of it is written down in the form of models, playbooks, checklists, and frameworks, the most valuable specialist knowledge lives in people’s heads and rarely gets captured anywhere durable. In compliance domains, for example, the same types of questions can arise across hundreds of product reviews, expert assessments take days of manual research, and inconsistency between assessments creates real organizational risk.
+Many large organizations have the same problem when it comes to specialist knowledge. **While some of it is written down in the form of models, playbooks, checklists, and frameworks, the ==most valuable specialist knowledge lives in people’s heads and rarely gets captured== anywhere durable**. In compliance domains, for example, the same types of questions can arise across hundreds of product reviews, expert assessments take days of manual research, and inconsistency between assessments creates real organizational risk.
 
-It’s not uncommon for experts to spend more time answering routine questions than on genuinely novel and ambiguous work where their judgment matters most. We need systems that can capture how an organization’s experts reason and make that knowledge available to everyone who needs it, so that expertise is easier to share, build on, and preserve.  
+It’s not uncommon for experts to **spend more time answering routine questions than on genuinely novel and ambiguous work where their judgment matters most**. We need systems that can capture how an organization’s experts reason and make that knowledge available to everyone who needs it, so that expertise is easier to share, build on, and preserve.  
   
-We set about solving this challenge by codifying institutional intelligence into an AI agent for a specific compliance domain. The agent combines a knowledge system that acts as the organization’s “second brain,” a reasoning layer that mirrors how domain experts actually think, and an automated improvement pipeline that compounds expert effort permanently. The patterns generalize to any enterprise domain with deep specialist knowledge, whether that is finance, security, or engineering.
+We set about solving this challenge by codifying institutional intelligence into an AI agent for a specific compliance domain. The agent combines a knowledge system that acts as the organization’s “second brain,”a reasoning layer that mirrors how domain experts actually think, and an automated improvement pipeline that compounds expert effort permanently. The patterns generalize to any enterprise domain with deep specialist knowledge, whether that is finance, security, or engineering.
 
 ## The Architecture at a Glance
 
